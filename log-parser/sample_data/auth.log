@@ -1,0 +1,23 @@
+2026-07-27 08:12:03 sshd[1201]: Accepted password for jsmith from 10.0.1.15 port 51234 ssh2
+2026-07-27 08:14:11 sshd[1202]: Failed password for invalid user admin from 185.220.101.4 port 44210 ssh2
+2026-07-27 08:14:13 sshd[1202]: Failed password for invalid user admin from 185.220.101.4 port 44212 ssh2
+2026-07-27 08:14:15 sshd[1202]: Failed password for invalid user admin from 185.220.101.4 port 44215 ssh2
+2026-07-27 08:14:18 sshd[1202]: Failed password for invalid user admin from 185.220.101.4 port 44220 ssh2
+2026-07-27 08:14:20 sshd[1202]: Failed password for invalid user admin from 185.220.101.4 port 44223 ssh2
+2026-07-27 08:14:22 sshd[1202]: Failed password for invalid user admin from 185.220.101.4 port 44227 ssh2
+2026-07-27 08:20:45 sshd[1210]: Accepted password for mgarcia from 10.0.1.22 port 51890 ssh2
+2026-07-27 09:01:33 sshd[1215]: Failed password for root from 91.240.118.222 port 39102 ssh2
+2026-07-27 09:01:35 sshd[1215]: Failed password for root from 91.240.118.222 port 39105 ssh2
+2026-07-27 09:01:38 sshd[1215]: Failed password for root from 91.240.118.222 port 39110 ssh2
+2026-07-27 09:15:02 sshd[1220]: Accepted publickey for dchen from 10.0.1.30 port 52011 ssh2
+2026-07-27 10:44:19 sshd[1230]: Failed password for apatel from 10.0.2.14 port 50122 ssh2
+2026-07-27 10:44:25 sshd[1230]: Failed password for apatel from 10.0.2.14 port 50128 ssh2
+2026-07-27 10:44:41 sshd[1230]: Accepted password for apatel from 10.0.2.14 port 50140 ssh2
+2026-07-27 11:02:09 sshd[1240]: Failed password for invalid user test from 45.155.205.77 port 41022 ssh2
+2026-07-27 11:02:11 sshd[1240]: Failed password for invalid user test from 45.155.205.77 port 41025 ssh2
+2026-07-27 11:02:14 sshd[1240]: Failed password for invalid user test from 45.155.205.77 port 41029 ssh2
+2026-07-27 11:02:16 sshd[1240]: Failed password for invalid user test from 45.155.205.77 port 41033 ssh2
+2026-07-27 11:02:19 sshd[1240]: Failed password for invalid user test from 45.155.205.77 port 41038 ssh2
+2026-07-27 11:02:21 sshd[1240]: Failed password for invalid user test from 45.155.205.77 port 41042 ssh2
+2026-07-27 11:02:24 sshd[1240]: Failed password for invalid user test from 45.155.205.77 port 41047 ssh2
+2026-07-27 13:30:55 sshd[1250]: Accepted password for rjohnson from 10.0.1.45 port 53002 ssh2

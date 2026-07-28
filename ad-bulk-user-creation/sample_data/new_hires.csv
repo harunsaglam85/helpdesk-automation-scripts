@@ -1,0 +1,6 @@
+FirstName,LastName,Department,JobTitle,OU
+John,Smith,IT,Help Desk Technician,OU=IT,OU=Employees,DC=corp,DC=local
+Maria,Garcia,Sales,Sales Associate,OU=Sales,OU=Employees,DC=corp,DC=local
+David,Chen,Finance,Financial Analyst,OU=Finance,OU=Employees,DC=corp,DC=local
+Aisha,Patel,IT,Network Administrator,OU=IT,OU=Employees,DC=corp,DC=local
+Robert,Johnson,Sales,Sales Manager,OU=Sales,OU=Employees,DC=corp,DC=local
