@@ -55,6 +55,28 @@ sample data:
   the log-parser detection logic is derived from
 - [`active-directory-home-lab`](https://github.com/harunsaglam85/active-directory-home-lab) -
   the AD environment these scripts are designed to operate against
+## Proof of Work
 
+Screenshots from actually running these tools against real systems - a
+personal laptop and a live 24/7 production trading server - not just
+sample data.
+
+### System Health Check - run on a personal Windows laptop
+![Health check on laptop](screenshots/01-health-check-laptop.png)
+
+### Real production auth.log - Hetzner server, before parsing
+![Real auth log sample](screenshots/02-real-auth-log-sample.png)
+
+### Pulling a 500-line real sample from the live log
+![Sample log extraction](screenshots/03-sample-log-extracted.png)
+
+### Log Parser - flagged brute-force IPs from real attack traffic
+![Flagged IPs from real data](screenshots/04-log-parser-flagged-ips.png)
+
+### Log Parser - full summary, 224 real events, 13 flagged out of 31 IPs
+![Full summary output](screenshots/05-log-parser-full-summary.png)
+
+### System Health Check - run against the live production trading server, confirming systemd services active
+![Health check on Hetzner production](screenshots/06-health-check-hetzner-production.png)
 ## Author
 Harun Saglam - [LinkedIn](https://linkedin.com/in/harun-saglam-362287264) | [GitHub](https://github.com/harunsaglam85)
